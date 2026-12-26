@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+.expo-home/
+.npm-cache/
+dist/
+.qa/
+.backup-*/
+*.log
+bundle.generated.js
+

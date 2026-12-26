@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Risk or Alive",
+    "slug": "risk-or-alive",
+    "version": "0.2.2",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#78bac0",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.hitsuga.riskoralive",
+      "edgeToEdgeEnabled": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.hitsuga.riskoralive",
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/icon.png"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
